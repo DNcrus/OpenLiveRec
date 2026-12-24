@@ -1,21 +1,39 @@
-MIT License
+OpenLiveRec-rs - Proprietary Non-Commercial License (All Rights Reserved)
 
-Copyright (c) 2026 DNcrus
+Copyright (c) 2026 DNcrus. All Rights Reserved.
+Official Repository: https://github.com/DNcrus/OpenLiveRec
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. OWNERSHIP
+This software, its binaries, source code, user interface, documentation, and
+associated files ("the Software") are the exclusive property of DNcrus. All
+rights not explicitly granted in this license are strictly reserved by DNcrus.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. PERMITTED USE
+You are granted a limited, non-exclusive, revocable, non-transferable license
+to download and run the unmodified Software solely for personal, non-commercial
+use.
 
+3. STRICTLY PROHIBITED ACTIONS
+Without prior written permission from DNcrus, you may NOT:
+  (a) Sell, resell, rent, lease, sublicense, monetize, bundle in paid products,
+      or use the Software for any commercial purpose.
+  (b) Rebrand, rename, claim authorship or ownership of the Software, or
+      present it under your own or any third party's name.
+  (c) Remove, alter, or obscure any copyright notices, branding, or attribution
+      to DNcrus.
+  (d) Modify, adapt, reverse-engineer, decompile, create derivative works from,
+      or redistribute modified versions of the Software.
+  (e) Mirror, re-upload, or redistribute the Software binaries on third-party
+      websites, repositories, or file hosts.
+
+4. MANDATORY ATTRIBUTION
+Any sharing, review, showcase, or public reference to the Software must clearly
+credit "DNcrus" as the original author and link directly to the official
+repository: https://github.com/DNcrus/OpenLiveRec
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL DNcrus
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF
+THE SOFTWARE.
