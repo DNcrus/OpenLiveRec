@@ -1,0 +1,17 @@
+name: Feature or Platform Request
+description: Suggest a new streaming platform or app improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature / Platform Summary
+      description: Describe what you want added and why it helps.
+    validations:
+      required: true
+  - type: input
+    id: url_example
+    attributes:
+      label: Example URL Format (for new platforms)
+      placeholder: "https://example.com/username"
