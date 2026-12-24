@@ -8,7 +8,7 @@
 [![Downloads](https://img.shields.io/github/downloads/DNcrus/OpenLiveRec/total?style=flat-square&color=10b981&label=Downloads)](https://github.com/DNcrus/OpenLiveRec/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078d4?style=flat-square)](https://github.com/DNcrus/OpenLiveRec/releases/latest)
 [![Stack](https://img.shields.io/badge/Core-Rust%20%2B%20Tauri%20v2-f97316?style=flat-square)](#architecture)
-[![License](https://img.shields.io/github/license/DNcrus/OpenLiveRec?style=flat-square&color=64748b)](LICENSE)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-ef4444?style=flat-square)](LICENSE)
 
 [**Download Latest `.exe`**](https://github.com/DNcrus/OpenLiveRec/releases/latest/download/OpenLiveRec-rs.exe) ·
 [**Features**](#key-features) ·
@@ -132,4 +132,4 @@ OpenLiveRec-rs/
 ## Privacy & License
 
 * **100% Local-First:** All cookies, credentials, recordings, and logs stay strictly on your machine. No telemetry, no analytics, and no external servers other than the streaming platforms you monitor and GitHub Releases when you check for updates.
-* Released under the [MIT License](LICENSE).
+* **All Rights Reserved (`Copyright (c) 2026 DNcrus`):** Free for personal, non-commercial use only. Selling, commercial use, rebranding, or redistributing without credit/permission is strictly prohibited. See [LICENSE](LICENSE).
